@@ -1,0 +1,4 @@
+I am 1This is file 2
+
+I am 0Hello from file 1
+
